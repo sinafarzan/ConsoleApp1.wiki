@@ -1,4 +1,4 @@
-# [Project] Wiki Template2
+# [Project] Wiki Template for Cosole.App1 wiki
 
 This is a wiki template. Here comes the description of the project.
 
